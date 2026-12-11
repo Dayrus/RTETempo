@@ -2,17 +2,142 @@
   "apiVersion": 1,
   "id": "tempo-rte",
   "name": "Tempo RTE",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "intervalSeconds": 300,
   "devices": [
     {
       "key": "tempo",
       "name": "Tempo Maison",
       "states": [
-        { "code": "couleur-jour", "label": "Couleur du jour", "type": "text" },
-        { "code": "date-jour", "label": "Date du jour Tempo", "type": "text" },
-        { "code": "couleur-demain", "label": "Couleur de demain", "type": "text" },
-        { "code": "date-demain", "label": "Date de demain Tempo", "type": "text" }
+        {
+          "code": "couleur-jour",
+          "label": "Couleur du jour",
+          "type": "text"
+        },
+        {
+          "code": "date-jour",
+          "label": "Date du jour Tempo",
+          "type": "text"
+        },
+        {
+          "code": "couleur-demain",
+          "label": "Couleur de demain",
+          "type": "text"
+        },
+        {
+          "code": "date-demain",
+          "label": "Date de demain Tempo",
+          "type": "text"
+        },
+        {
+          "code": "quota-bleu",
+          "label": "Quota de jours bleus",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "passes-bleu",
+          "label": "Jours bleus écoulés",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "restants-bleu",
+          "label": "Jours bleus restants",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "quota-blanc",
+          "label": "Quota de jours blancs",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "passes-blanc",
+          "label": "Jours blancs écoulés",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "restants-blanc",
+          "label": "Jours blancs restants",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "quota-rouge",
+          "label": "Quota de jours rouges",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "passes-rouge",
+          "label": "Jours rouges écoulés",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "restants-rouge",
+          "label": "Jours rouges restants",
+          "type": "integer",
+          "unit": "jours"
+        },
+        {
+          "code": "saison-periode",
+          "label": "Saison Tempo",
+          "type": "text"
+        },
+        {
+          "code": "saison-debut",
+          "label": "Début de saison",
+          "type": "text"
+        },
+        {
+          "code": "saison-fin",
+          "label": "Fin de saison",
+          "type": "text"
+        },
+        {
+          "code": "compteurs-au",
+          "label": "Date de référence des compteurs",
+          "type": "text"
+        },
+        {
+          "code": "calendrier",
+          "label": "Calendrier de la saison",
+          "type": "json"
+        },
+        {
+          "code": "legende",
+          "label": "Légende des couleurs",
+          "type": "json"
+        },
+        {
+          "code": "donnees-fraiches",
+          "label": "Données à jour",
+          "type": "boolean"
+        },
+        {
+          "code": "collecte-le",
+          "label": "Dernière collecte du fournisseur",
+          "type": "text"
+        },
+        {
+          "code": "perime-apres",
+          "label": "Péremption des données",
+          "type": "text"
+        },
+        {
+          "code": "source",
+          "label": "Source et attribution",
+          "type": "json"
+        },
+        {
+          "code": "compteurs-valides",
+          "label": "Compteurs complets et à jour",
+          "type": "boolean"
+        }
       ]
     }
   ]

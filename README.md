@@ -1,11 +1,20 @@
 # Tempo RTE pour Domotique
 
-Publie le contenu de ce dossier à la racine d’un dépôt GitHub dédié, crée un tag `v1.0.0`
-puis installe ce dépôt et ce tag via **Administration → Modules**. Active ensuite le module.
+Publie les trois fichiers à la racine du dépôt RTETempo et crée le tag `v1.1.0`.
+Dans **Administration → Modules**, installe ce tag depuis le même dépôt, puis réactive le module.
+Les quatre états de la version 1.0.0 et leur historique sont conservés.
 
-Le module interroge Jour Tempo toutes les cinq minutes. Source des couleurs : RTE,
+Le module interroge Jour Tempo toutes les cinq minutes. Source : RTE,
 API Tempo Like Supply Contract, via [Jour Tempo](https://jourtempo.fr/api/).
-Une date incohérente, une réponse périmée ou une couleur non annoncée donne `INCONNU`.
-Une erreur réseau conserve la dernière collecte réussie. Utilise la date associée à la couleur
-dans les usages qui exigent une donnée à jour. Les valeurs sont des couleurs de jours du calendrier,
-indépendamment du passage des heures pleines aux heures creuses.
+
+- Couleurs et dates du jour et de demain.
+- Quota, jours écoulés et restants pour chaque couleur.
+- Période, début et fin de saison, et date de référence des compteurs.
+- Calendrier de la saison au format JSON date → couleur, et légende.
+- Date de collecte, date de péremption, indicateurs de fraîcheur et attribution.
+
+Une couleur non annoncée, une date incohérente ou une donnée périmée donne `INCONNU`.
+Les compteurs absents ou périmés conservent leur dernière valeur ; vérifie
+**Compteurs complets et à jour** avant de les utiliser. Une erreur réseau conserve la
+dernière collecte réussie. La péremption et la date d'application permettent
+de contrôler l'âge des données. Les couleurs correspondent au calendrier Tempo.
