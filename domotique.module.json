@@ -1,0 +1,19 @@
+{
+  "apiVersion": 1,
+  "id": "tempo-rte",
+  "name": "Tempo RTE",
+  "version": "1.0.0",
+  "intervalSeconds": 300,
+  "devices": [
+    {
+      "key": "tempo",
+      "name": "Tempo Maison",
+      "states": [
+        { "code": "couleur-jour", "label": "Couleur du jour", "type": "text" },
+        { "code": "date-jour", "label": "Date du jour Tempo", "type": "text" },
+        { "code": "couleur-demain", "label": "Couleur de demain", "type": "text" },
+        { "code": "date-demain", "label": "Date de demain Tempo", "type": "text" }
+      ]
+    }
+  ]
+}
